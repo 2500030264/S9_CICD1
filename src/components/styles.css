@@ -1,0 +1,164 @@
+/* =========================
+   BASE RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  min-height: 100vh;
+  font-family: "Montserrat", Arial, sans-serif;
+  background-color: #0b1020;
+  color: #eaeaf0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.glass-container {
+  width: 92%;
+  max-width: 880px;
+  background-color: #141a33;
+  padding: 2.2rem;
+  border-radius: 20px;
+  box-shadow:
+    0 12px 25px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* =========================
+   HEADER / NAV LINKS
+========================= */
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.head a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #eaeaf0;
+  background-color: #1f2650;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.head a:hover {
+  background-color: #2b34a0;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   INPUT FIELD
+========================= */
+input {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid #2a3160;
+  background-color: #0f1530;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+}
+
+input::placeholder {
+  color: #9aa0d0;
+}
+
+input:focus {
+  border-color: #4f6cff;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button,
+.glass-btn {
+  width: 100%;
+  margin-top: 1.2rem;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #4f6cff;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+button:hover,
+.glass-btn:hover {
+  background-color: #6b84ff;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   LIST ITEMS
+========================= */
+ul {
+  list-style: none;
+  margin-top: 1.8rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+li {
+  padding: 14px;
+  border-radius: 12px;
+  background-color: #1b2145;
+  border: 1px solid #2a3160;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+.error-message {
+  margin-top: 1rem;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: #3a1620;
+  color: #ff8c8c;
+  font-weight: 600;
+  border: 1px solid #6a2430;
+}
+
+/* =========================
+   LOADER
+========================= */
+.loader {
+  margin: 2rem auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 4px solid #2a3160;
+  border-top-color: #4f6cff;
+  animation: spin 0.8s linear infinite;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
